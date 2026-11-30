@@ -1,0 +1,23 @@
+{
+  "title": "CPU Control",
+  "cpuTarget": "Temperature limit (°C)",
+  "powerToggle": "Power limits",
+  "sustained": "Sustained (W)",
+  "boost": "Boost (W)",
+  "readCpu": "Read limits",
+  "applyCpu": "Apply",
+  "restoreCpu": "Restore",
+  "install": "Install RyzenAdj",
+  "cpuMissing": "RyzenAdj is required.",
+  "cpuUnknown": "Read limits to view current settings.",
+  "cpuReadings": "%1°C limit · %2 W sustained · %3 W boost",
+  "liveCpu": "%1°C",
+  "busy": "Authorizing / applying…",
+  "close": "Close",
+  "refreshDone": "Updated.",
+  "manualOption": "Manual",
+  "customize": "Customize",
+  "presetName": "Preset name",
+  "savePreset": "Save custom",
+  "deletePreset": "Delete custom"
+}
