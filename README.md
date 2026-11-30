@@ -5,11 +5,11 @@ Omarchy bar widget for live CPU temperature, manual limits, and named power pres
 ## Install
 
 ~~~sh
-omarchy plugin add git@github.com:ShahinMohamed/omarchy-cpu-control.git --enable
+omarchy plugin add https://github.com/ShahinMohamed/omarchy-cpu-control.git --enable
 omarchy pkg aur add ryzenadj
 ~~~
 
-Access to this repository is needed to clone it. CPU tuning requires RyzenAdj and prompts through polkit.
+CPU Control requires Python 3. Tuning requires supported AMD hardware, RyzenAdj, and a working polkit authentication agent.
 
 ## Use
 
@@ -30,9 +30,21 @@ restores firmware defaults.
 Custom presets: ~/.local/state/omarchy-thermal/presets.json
 Recovery: ~/.local/state/omarchy-thermal/session.json (current boot only)
 
+## Remove
+
+Use **Restore** first if you want to restore limits the plugin recorded for this boot. Then remove the widget.
+
+~~~sh
+omarchy plugin remove shahin.thermal
+~~~
+
 ## Verify
 
 ~~~sh
 python3 -B -m unittest -v
 omarchy plugin validate .
 ~~~
+
+## License
+
+[MIT](LICENSE)
